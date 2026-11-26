@@ -5,9 +5,10 @@ t-top
 b-bottom
 s-left
 E-right
-x-left right
+x-left+right
 y-top+bottom
 --------------------------
+//value for margin and padding
 0-0 rem
 1-0.25 rem
 2-0.5 rem
@@ -21,3 +22,43 @@ w-50  |  h-50
 w-75  |  h-75
 w-100 |  h-100
     auto==according to the contant
+//border
+class=border border-5 rounded rounded circle b-top b-star b-end b-bottom
+//img
+class=thumbnel 
+//table
+class=table-border borderless tabble-strip(zebra effect)
+//flex
+inline,inline-block,flex-colume,flex-colume revers,justify item,
+GRID
+class=divide screen in 12 part
+<div>class="row"
+<div class=col-sm-6
+	class=col-sl-3
+	class=col-md-3>
+
+.col<576px
+.col-sm>=576px
+.col-md>=765px
+.col-dg>=992px
+.col-xl<1200px
+.col-xxl<1400px
+//alert==pipop message
+//button-btn btn-primary btn-active,disable
+//spinner text-color name,class=sppiner-border
+//drop-down=divider,jheader,dropdown-toggle,target
+//collapse-large amount of contant
+//accordion-for small amount of contant
+
+bootstrap-open source from 2011
+download->anread->
+//offline bootstrap(important for exam)
+inside head tag->
+<meta name="viewport" content="">
+link href="bootstrap.min.css" rel="stylesheet"></link>
+<script src="bootstrap.bundle.min.js></script>
+
+import========grid,dropdown,accordion
+
+text-danger,success,white,
+bg-transparent
