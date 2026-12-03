@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="Container bg-success" p-5>
+        <form class="mt-4">
+            <h4>User Information</h4>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="form-floating">
+                        <input type="text" class="form-control" placeholder="Username">
+                        <label class="fw-bold">Username</label>
+                    </div>
+                <div class="form-text">This field is disable</div>
+                </div>
+                <div class="col-md-4">
+                     <div class="form-floating">
+                        <input type="email" class="form-control" placeholder="Enter a mail">
+                        <label class="fw-bold">Email</label>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label" class="fw-bold">User Id(autoassigned)</label>
+                    <input type="text" class="form-control-plaintext" value="In-001" readonly>
+                </div>   
+
+            </div>
+            <h2 class="mt-4">Location</h2>
+            <div class="row">
+                <div class="col">
+                    <div class="form-floating">
+                        <select class="form-select">
+                            <option value="" class="fw-bold">select your city</option>
+                            <option>Ahendabed</option>
+                            <option>Aanad</option>
+                            <option>masuri</option>
+                            <option>Ahendabed</option>
+                        </select>
+                        <label>city</label>
+                    </div>
+                </div>
+            </div>
+            <h2>Pesonal Detail:</h2>
+            <div class="row">
+                <div class="col-sm-6">
+                    <label class="form-label fw-bold">Gender</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sender" value="female">
+                        <label class="form-check-label">Female</label>  
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sender" value="male">
+                        <label class="form-check-label">Male</label>  
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="sender" value="other">
+                        <label class="form-check-label">other</label>  
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <label class="form-label fw-label">Hobbies</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" value="h1">
+                        <label class="form-check-label">Reading</label>
+                    </div>
+                     <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" value="h1">
+                        <label class="form-check-label">Writting</label>
+                    </div>
+                     <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="checkbox" value="h1">
+                        <label class="form-check-label">sleeping</label>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-6 mb-4">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" value="newsletter" checked>
+                        <label class="form-check-label">subscribe to Newsletter</label>
+                    </div>
+                </div>
+                <div class="col-sm-6 mb-4">
+                    <h5 class="mb-1"> Satisfaction Level</h5>
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Very Poor</span>
+                        <span>Poor</span>
+                        <span>Everage</span>
+                        <span>Good</span>
+                        <span>Execellent</span>
+                </div>
+                <input type="range" class="form-range" min="1" max="5" step="1">
+            </div>
+            <h5>Donation</h5>
+            <div class="row">
+                <div class="col-sm-6 mb-4">
+                    <div class="input-group">
+                        <span class="input-group-text"> Rs.</span>
+                        <input type="text" class="form-control" placeholder="Amount">  
+                    </div>
+                </div>
+                <div class="col-sm-6 mb-5">
+                    <div class="input-group">
+                            <span class="input-group-text">First and Last name</span>
+                            <input type="text" class="form-control">
+                            <input type="text" class="form-control">
+                            
+                    </div>
+
+                </div>
+                </div>
+            </div>
+            <textarea class="form-control" col="5" rows="5" placeholder="comment"></textarea><br> 
+            <button type="submit" class="btn btn-primary col-sm-12">submit</button>
+        </form>
+       
+    </div>
+</body>
+</html>
