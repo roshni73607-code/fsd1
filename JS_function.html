@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+
+        // var a=20
+        // var b=25
+        // function abc()
+        
+        // {
+        //     var a=10
+        //     console.log(a)
+        // }
+        // abc()
+        // console.log(a-b)
+
+        // function Showmessage(){
+        //     alert("button clicked")
+        // }
+        
+
+
+        // function Showmessage(a,b){
+        //     alert(a+"+"+b+"="+a+b)
+        // }
+
+        // function add(a,b){
+        //     return a/b
+        // }
+
+        // let result=add(5,5)
+        // document.write(result)
+
+        //fuction automatically executing
+        // (function(){document.write("Welcome to our website")})()
+
+        //one function call another function
+        function info(first,last){
+            var full=first+""+last;
+            return full;
+        }
+        function hello(){
+            var result=info("ABC","XYZ");
+            document.write(result);
+        }
+        //*********************arrow function*************************************
+        // with a single parameter
+        const squar= x=>x*x
+        console.log(squar(5))
+
+
+        //multiple parameter
+        const square=(x,y)=>x+y
+        console.log(square(2,4))
+
+        //without parameter
+        const sayhello=()=>"Hello"
+        console.log(sayhello())
+
+        //block body
+        const multiply=(a,b)=>{
+            const result=a*b
+            return result
+        }
+        console.log(multiply(4,5))
+    </script>
+</head>
+<body>
+    <input type="button" value="function calling" onclick="hello()">
+</body>
+</html>

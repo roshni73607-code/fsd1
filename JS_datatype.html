@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var a=undefined
+        var b="test"
+        var c=true
+        var d=5
+        var e=null
+        document.write(typeof(a)+"<br>")
+        document.write(typeof(b)+"<br>")
+        document.write(typeof(c)+"<br>")
+        document.write(typeof(d)+"<br>")
+        document.write(typeof(e)+"<br>")
+        //non-primitive datatype
+        //object
+        const person={firstname:"Rahul",lastname:"maurya",age:20}
+        document.write(person.firstname,"<br>")
+        document.write(person["lastname"],"<br>")
+        document.write(person["age"],"<br>")
+        //array-->[1,2,3]
+        const fruit=["banana","apple","orange","mango"]
+        document.write(fruit[0],"<BR>")
+        document.write(fruit.length,"<br>")//total length
+        document.write(fruit.length-1,"<br>")//total length-1
+        document.write(fruit[fruit.length-2],"<br>")//last second
+        //array of object
+        let students=[{name:"Rahul",age:20,rollNo:20},
+                    {name:"Romil",age:20,rollNo:21},
+                    {name:"Rohit",age:20,rollNo:22},
+                    {name:"Rohan",age:20,rollNo:23}]
+        document.write(students[0].name,"<br>")
+        document.write(students[2].rollNo)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

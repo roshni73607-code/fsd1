@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //if condition
+        let rollno10indivisionB9=true;
+        if(rollno10indivisionB9){
+            document.write("welcome","<br>")
+        }
+        //if else
+        let age=16;
+        if(age<18){
+            document.write("not allowed","<br>")
+        }
+        else{
+            document.write("allowed")
+        }
+        //else..if
+        let score=99;
+        if(score>=90){
+            document.write("Grade A","<br>")
+        }
+        else if(score>=80){
+            document.write("Grade B")
+        }
+        else if(score>=60){
+            document.write("Grade C")
+        }
+        else{
+            document.write("Fail")
+        }
+        //switch
+        let role=undefined
+        switch(role){
+            case "admin":console.log("full access");
+            break;
+            case "aditor":console.log("edit access");
+            break;
+            case "viewers":console.log("read only");
+            break;
+            default:console.log("no acess");
+               }
+        //ternary
+        let age2=20
+        let result=age2>=18? "Adult":"Minor";
+        console.log(result)
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
