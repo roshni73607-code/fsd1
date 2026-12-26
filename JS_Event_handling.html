@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+   <!-- <script>
+     //function call without parameter
+    //     function down(){
+    //         document.getElementById("test").innerHTML="MouseDown"
+    //     }
+
+    //   //function call with this as parameter
+    //     function down(x){
+    //        x.innerHTML="MouseUp";
+    //        x.style.color="green"
+    //     }
+
+
+   </script>  -->
+   <!-- <p onmouseup="down(this)">"Test-1"</p> -->
+
+
+    <!-- //inline java script -->
+   <p onmouseover="this.style.color='Red';this.innerHTML='mouseover'">Test</p>
+
+
+   <!-- onclick -->
+   <h2 onclick="alert(this.innerHTML)">Hello</h2>
+   <button onclick="alert('clicked')">check</button>
+
+   <!-- onmousedown---onmouseup -->
+   <div onmousedown="mdown(this)" onmouseup="mup(this)">click me</div>
+   <script>
+    function mdown(e){
+        e.style.backgroundColor="Yellow";
+        e.innerHTML="Mousedown"
+    }
+
+     function mup(e){
+        e.style.backgroundColor="Pink";
+        e.innerHTML="Mouseup"
+    }
+
+   </script>
+     <!-- // onmouseover-----onmouseout -->
+
+     <div onmouseover="mdown(this)" onmouseout="mup(this)">click me</div>
+   <script>
+     // onmouseover-----onmouseout
+
+      function mdown(e){
+        e.style.backgroundColor="Yellow";
+        e.innerHTML="Mousedown"
+    }
+
+     function mup(e){
+        e.style.backgroundColor="Pink";
+        e.innerHTML="Mouseup"
+    }
+    </script>
+</body>
+</html>
